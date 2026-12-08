@@ -6,9 +6,21 @@ services:
     image: netty:centos-6-1.11
     build:
       args:
-        java_version : "11.0.14-zulu"
+        java_version : "11.0.22-zulu"
 
   build:
+    image: netty:centos-6-1.11
+
+  build-testsuite:
+    image: netty:centos-6-1.11
+
+  build-handler-boringssl:
+    image: netty:centos-6-1.11
+
+  build-codecs:
+    image: netty:centos-6-1.11
+
+  build-testsuites-extra:
     image: netty:centos-6-1.11
 
   build-leak:
